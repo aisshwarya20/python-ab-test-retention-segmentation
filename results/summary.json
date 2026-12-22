@@ -1,0 +1,167 @@
+{
+  "srm": {
+    "n_control": 20188,
+    "n_treatment": 19812,
+    "chi2": 3.534,
+    "p_value": 0.0601
+  },
+  "conversion": {
+    "rate_a": 0.18447,
+    "rate_b": 0.19483,
+    "diff": 0.01037,
+    "relative_lift": 0.05619,
+    "ci_low": 0.00268,
+    "ci_high": 0.01805,
+    "z": 2.64422,
+    "p_value": 0.00819
+  },
+  "power": {
+    "n_per_group": 19812,
+    "mde_abs": 0.01092,
+    "n_needed_for_observed_lift": 22453
+  },
+  "by_platform": [
+    {
+      "platform": "mobile",
+      "users": 18056,
+      "control": "16.3%",
+      "treatment": "19.3%",
+      "lift_pts": 2.98,
+      "ci_98.3%": "+1.61 to +4.34",
+      "p_value": "<0.0001",
+      "significant": "yes"
+    },
+    {
+      "platform": "tv",
+      "users": 12007,
+      "control": "21.7%",
+      "treatment": "20.7%",
+      "lift_pts": -0.97,
+      "ci_98.3%": "-2.76 to +0.81",
+      "p_value": 0.1916,
+      "significant": "no"
+    },
+    {
+      "platform": "web",
+      "users": 9937,
+      "control": "18.3%",
+      "treatment": "18.3%",
+      "lift_pts": -0.05,
+      "ci_98.3%": "-1.91 to +1.81",
+      "p_value": 0.95,
+      "significant": "no"
+    }
+  ],
+  "revenue_90d": {
+    "mean_control": 7.253,
+    "mean_treatment": 7.757,
+    "diff": 0.504,
+    "ci_low": 0.17,
+    "ci_high": 0.833,
+    "share_boot_above_zero": 0.9988
+  },
+  "retention": {
+    "table": [
+      {
+        "day": 30,
+        "control": "91.1%",
+        "treatment": "92.7%",
+        "gap_pts": 1.6
+      },
+      {
+        "day": 60,
+        "control": "82.8%",
+        "treatment": "84.3%",
+        "gap_pts": 1.5
+      },
+      {
+        "day": 90,
+        "control": "75.1%",
+        "treatment": "77.7%",
+        "gap_pts": 2.6
+      }
+    ],
+    "logrank_chi2": 15.24,
+    "logrank_p": 9.48e-05,
+    "paid_control": 3724,
+    "paid_treatment": 3860
+  },
+  "k_selection": {
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "inertia": [
+      45675.7,
+      28283.6,
+      20428.4,
+      18474.8,
+      16932.8,
+      15878.2
+    ],
+    "silhouette": [
+      0.349,
+      0.437,
+      0.438,
+      0.355,
+      0.316,
+      0.253
+    ],
+    "chosen_k": 4
+  },
+  "purity_vs_true_personas": 0.9952,
+  "segments": [
+    {
+      "segment": "Binge enthusiasts",
+      "subscribers": "2,723",
+      "share_of_base": "22.7%",
+      "watch_hrs_wk": 14.2,
+      "sessions_wk": 9.0,
+      "days_since_last (median)": 1,
+      "mobile_share": "30%",
+      "premium_plan": "36%",
+      "churn_next_30d": "2.7%",
+      "share_of_all_churn": "7.3%"
+    },
+    {
+      "segment": "Casual weekenders",
+      "subscribers": "4,601",
+      "share_of_base": "38.3%",
+      "watch_hrs_wk": 4.0,
+      "sessions_wk": 2.5,
+      "days_since_last (median)": 4,
+      "mobile_share": "40%",
+      "premium_plan": "11%",
+      "churn_next_30d": "6.0%",
+      "share_of_all_churn": "27.4%"
+    },
+    {
+      "segment": "Mobile snackers",
+      "subscribers": "2,921",
+      "share_of_base": "24.3%",
+      "watch_hrs_wk": 5.0,
+      "sessions_wk": 10.0,
+      "days_since_last (median)": 1,
+      "mobile_share": "85%",
+      "premium_plan": "10%",
+      "churn_next_30d": "9.0%",
+      "share_of_all_churn": "26.0%"
+    },
+    {
+      "segment": "Drifting",
+      "subscribers": "1,755",
+      "share_of_base": "14.6%",
+      "watch_hrs_wk": 1.0,
+      "sessions_wk": 0.7,
+      "days_since_last (median)": 16,
+      "mobile_share": "50%",
+      "premium_plan": "10%",
+      "churn_next_30d": "22.6%",
+      "share_of_all_churn": "39.3%"
+    }
+  ]
+}
