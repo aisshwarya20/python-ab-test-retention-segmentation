@@ -131,7 +131,11 @@ The headline: one segment in seven produces two cancellations in five.
 
 Command: `python notebooks/build_notebook.py`, or open the notebook in Jupyter and run all cells.
 
-## Step 17 · Check every number
+## Step 17 · Add an interactive app (`app/streamlit_app.py`)
+
+A Streamlit app turns the analysis into something a recruiter can click through: filter the test by platform and channel, change the significance level, compare retention curves, and change k for the segmentation. It imports the same functions from `src/`, so its numbers match the README (checked with Streamlit's built-in `AppTest`: 18.45% vs 19.48%, p = 0.0082 with no filters). `app/requirements.txt` holds only what the app needs, which keeps the free cloud deployment fast.
+
+## Step 18 · Check every number
 
 Every figure in the README was copied from `results/summary.json` or the tables in `results/`, and the notebook output was checked to match.
 

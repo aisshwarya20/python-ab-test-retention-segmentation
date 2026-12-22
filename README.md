@@ -111,6 +111,17 @@ jupyter notebook notebooks/ab_test_and_segmentation.ipynb   # the narrated versi
 
 Every number in this README comes from `results/summary.json` and the tables in `results/`.
 
+## Interactive app (Streamlit)
+
+`app/streamlit_app.py` lets you filter the experiment by platform and channel, change the significance level, compare retention curves, and re-run the segmentation with a different number of segments. It uses the same numpy functions as the analysis.
+
+```bash
+pip install -r app/requirements.txt
+streamlit run app/streamlit_app.py
+```
+
+To publish it free on Streamlit Community Cloud: sign in at share.streamlit.io with GitHub, choose **Create app**, pick this repository, branch `main`, main file path `app/streamlit_app.py`, and deploy.
+
 ## Repository layout
 
 ```
@@ -122,6 +133,7 @@ python-ab-test-retention-segmentation/
 │   ├── generate_data.py                   synthetic data (seed 2025)
 │   ├── stats_tools.py                     the statistics, in numpy
 │   └── analysis.py                        full pipeline, all charts
+├── app/streamlit_app.py                   interactive explorer (Streamlit)
 ├── tests/test_stats_tools.py              checks against scipy
 ├── data/                                  experiment_users.csv, subscribers.csv
 ├── figures/                               9 charts
